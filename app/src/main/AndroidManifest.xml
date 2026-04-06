@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Разрешения -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Поддержка экранов -->
+    <supports-screens
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:smallScreens="false"
+        android:xlargeScreens="true" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
+
+        <!-- MainActivity - входная точка -->
+        <activity
+            android:name=".MainActivity"
+            android:screenOrientation="portrait"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- SecondActivity -->
+        <activity
+            android:name=".SecondActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- ThirdActivity -->
+        <activity
+            android:name=".ThirdActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- FourthActivity -->
+        <activity
+            android:name=".FourthActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- FragmentActivity -->
+        <activity
+            android:name=".FragmentActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- DetailActivity -->
+        <activity
+            android:name=".DetailActivity"
+            android:screenOrientation="portrait" />
+
+    </application>
+</manifest>
